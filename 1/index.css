@@ -1,0 +1,36 @@
+.image{
+    width:3x00px;
+    height:200px;
+    margin-left:850px;
+}
+
+div{
+    text-align:center;
+
+}
+
+h2{
+    color:rgb(0, 0, 0);
+    margin-left:1500px;
+    margin-top:-200px;
+    font-size:50px;
+}
+
+
+body{
+    background-image:url(./DJI_0105-New-Low.jpg);
+    background-size:cover;
+    BACKGROUND-REPEAT:NO-REPEAT;
+    
+   
+}
+
+.list{
+    margin-right:1350px;
+    color:rgb(9, 8, 11);
+    font-size:50px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:bold;
+    font-style:italic;
+    
+}
